@@ -12,8 +12,8 @@
 
 <!-- Profile Views & Followers -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=guliamayank971-stack&label=PROFILE%20VIEWS&color=6C63FF&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/guliamayank971-stack?label=FOLLOWERS&color=6C63FF&style=for-the-badge" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=flamerjet&label=PROFILE%20VIEWS&color=6C63FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/flamerjet?label=FOLLOWERS&color=6C63FF&style=for-the-badge" alt="Followers" />
 </div>
 
 <br/>
@@ -85,12 +85,12 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=guliamayank971-stack&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guliamayank971-stack&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=flamerjet&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flamerjet&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=guliamayank971-stack&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=flamerjet&theme=tokyonight&hide_border=true" height="170" />
 </div>
 
 <br/>
