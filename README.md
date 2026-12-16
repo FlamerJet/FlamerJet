@@ -59,13 +59,13 @@ Live Demo : https://flamerjet.github.io/Web-dev-project/
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FlamerJet&theme=github_dark&exclude_repos=Web-dev-project,campus-crowd-system&exclude=CSS,HTML" width="100%" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
   <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FlamerJet&theme=github_dark&exclude_repos=Web-dev-project,campus-crowd-system&exclude=CSS,HTML" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FlamerJet&theme=github_dark&exclude_repos=Web-dev-project,campus-crowd-system&exclude=CSS,HTML" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
   <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FlamerJet&theme=github_dark&exclude_repos=Web-dev-project,campus-crowd-system&exclude=CSS,HTML" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FlamerJet&theme=github_dark&utcOffset=5.5&exclude_repos=Web-dev-project,campus-crowd-system&exclude=CSS,HTML" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" />
 </div>
 
 ---
